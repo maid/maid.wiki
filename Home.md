@@ -6,6 +6,7 @@ Ideas for Using Maid
 * Moving files after a defined time (working - check the maid sample command)
 * Deleting files after a defined time  (working - check the maid sample command)
 * Renaming files (idea, maybe using move?)
+* Checking for several file-types/extensions at once (idea to make single rules more flexible)
 
 Misc
 ----
