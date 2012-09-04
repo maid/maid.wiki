@@ -1,12 +1,14 @@
 Ideas for Using Maid
 --------------------
 
-* Please share :)
+Please share :)
+
 * Adding files to iTunes on Mac OS X (working - check the maid sample command)
 * Moving files after a defined time (working - check the maid sample command)
 * Deleting files after a defined time  (working - check the maid sample command)
 * Renaming files (idea, maybe using move?)
 * Checking for several file-types/extensions at once (idea to make single rules more flexible)
+* Clean out a working directory once a day.  That is, put temporary files that you don't need to keep more than a day in `~/tmp` and then have Maid automatically `trash` that folder and recreate it once a day.
 
 Misc
 ----
