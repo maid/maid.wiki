@@ -2,6 +2,10 @@ Ideas for Using Maid
 --------------------
 
 * Please share :)
+* Adding files to iTunes on Mac OS X (working - check the maid sample command)
+* Moving files after a defined time (working - check the maid sample command)
+* Deleting files after a defined time  (working - check the maid sample command)
+* Renaming files (idea, maybe using move?)
 
 Misc
 ----
