@@ -1,5 +1,5 @@
-Ideas
------
+Ideas for Using Maid
+--------------------
 
 * Please share :)
 
