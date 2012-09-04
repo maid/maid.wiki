@@ -11,6 +11,9 @@ Tweets
 
 Ones I've found while searching.  Add your own by viewing details and then clicking "embed this tweet".
 
+<blockquote class="twitter-tweet"><p>Maid – Paresseux mais ordonné !: Maid est un petit soft développé en Ruby, donc qui fonctionne sur tous les OS e... <a href="http://t.co/xnYGL9Hu" title="http://bit.ly/TyD3Oq">bit.ly/TyD3Oq</a></p>&mdash; bas (@hadopiland) <a href="https://twitter.com/hadopiland/status/241138467197841408" data-datetime="2012-08-30T11:41:05+00:00">August 30, 2012</a></blockquote>
+<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 <blockquote class="twitter-tweet"><p>Maid – Paresseux mais ordonné ! <a href="http://t.co/d36mTowU" title="http://korben.info/maid-ruby-script.html">korben.info/maid-ruby-scri…</a> - une gem pour tout ranger !</p>&mdash; David Authier (@david_authier) <a href="https://twitter.com/david_authier/status/241437800350760960" data-datetime="2012-08-31T07:30:31+00:00">August 31, 2012</a></blockquote>
 <script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
