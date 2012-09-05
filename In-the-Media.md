@@ -19,6 +19,9 @@ Ones I've found while searching.  Add your own by viewing details and then click
 <blockquote class="twitter-tweet"><p>Maid – Paresseux mais ordonné !: Maid est un petit soft développé en Ruby, donc qui fonctionne sur tous les OS e... <a href="http://t.co/xnYGL9Hu" title="http://bit.ly/TyD3Oq">bit.ly/TyD3Oq</a></p>&mdash; bas (@hadopiland) <a href="https://twitter.com/hadopiland/status/241138467197841408" data-datetime="2012-08-30T11:41:05+00:00">August 30, 2012</a></blockquote>
 <script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
+<blockquote class="twitter-tweet"><p>Ruby5 Episode #302: HAR Archives, Capybara 2.0, Resque 1.22.0, Maid, An Evening with DHH, &amp; JRuby Gems <a href="http://t.co/Y6j1CPir" title="http://bit.ly/S54x34">bit.ly/S54x34</a></p>&mdash; Ruby5 (@rubyfive) <a href="https://twitter.com/rubyfive/status/241524373918457856" data-datetime="2012-08-31T13:14:32+00:00">August 31, 2012</a></blockquote>
+<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 <blockquote class="twitter-tweet"><p>Maid – Paresseux mais ordonné ! <a href="http://t.co/d36mTowU" title="http://korben.info/maid-ruby-script.html">korben.info/maid-ruby-scri…</a> - une gem pour tout ranger !</p>&mdash; David Authier (@david_authier) <a href="https://twitter.com/david_authier/status/241437800350760960" data-datetime="2012-08-31T07:30:31+00:00">August 31, 2012</a></blockquote>
 <script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
