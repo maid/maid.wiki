@@ -48,3 +48,5 @@ Ones I've found while searching.  Add your own by viewing details and then click
 
 <blockquote class="twitter-tweet"><p>benjaminoakes/maid - GitHub <a href="http://t.co/tutvYOKm" title="http://dlvr.it/25jlQX">dlvr.it/25jlQX</a></p>&mdash; Uwe Stoll(@digitalseven) <a href="https://twitter.com/digitalseven/status/242802421825409025" data-datetime="2012-09-04T01:53:03+00:00">September 4, 2012</a></blockquote>
 <script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet"><p>This is an example of beautiful, practical scripting and automation with Ruby <a href="http://t.co/gsG9IG5k" title="http://github.com/benjaminoakes/">github.com/benjaminoakes/</a>…</p>&mdash; Rodrigo Alves Vieira (@rodrigoavie) <a href="https://twitter.com/rodrigoavie/status/243671189757767680" data-datetime="2012-09-06T11:25:13+00:00">September 6, 2012</a></blockquote>
