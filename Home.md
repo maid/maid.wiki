@@ -18,4 +18,5 @@ Misc
 Maintenance
 -----------
 
+* [[Contributing]]
 * [[Release Process]]
