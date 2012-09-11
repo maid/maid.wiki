@@ -1,1 +1,1 @@
-It's recommended to develop Maid within a Virtual Machine (e.g. Vagrant), just so you don't accidentally end up harming your main machine.
+It's recommended to develop Maid within a Virtual Machine (e.g. Vagrant), just so you don't accidentally end up harming your main machine.  Ubuntu 12.04 (Precise) is recommended.
