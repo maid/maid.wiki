@@ -1,1 +1,1 @@
-It's recommended to develop Maid within a Virtual Machine (e.g. Vagrant).
+It's recommended to develop Maid within a Virtual Machine (e.g. Vagrant), just so you don't accidentally end up harming your main machine.
