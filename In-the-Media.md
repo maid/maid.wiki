@@ -17,36 +17,25 @@ Tweets
 Ones I've found while searching.  Add your own by viewing details and then clicking "embed this tweet".
 
 <blockquote class="twitter-tweet"><p>Maid – Paresseux mais ordonné !: Maid est un petit soft développé en Ruby, donc qui fonctionne sur tous les OS e... <a href="http://t.co/xnYGL9Hu" title="http://bit.ly/TyD3Oq">bit.ly/TyD3Oq</a></p>&mdash; bas (@hadopiland) <a href="https://twitter.com/hadopiland/status/241138467197841408" data-datetime="2012-08-30T11:41:05+00:00">August 30, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p>Ruby5 Episode #302: HAR Archives, Capybara 2.0, Resque 1.22.0, Maid, An Evening with DHH, &amp; JRuby Gems <a href="http://t.co/Y6j1CPir" title="http://bit.ly/S54x34">bit.ly/S54x34</a></p>&mdash; Ruby5 (@rubyfive) <a href="https://twitter.com/rubyfive/status/241524373918457856" data-datetime="2012-08-31T13:14:32+00:00">August 31, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p>Maid – Paresseux mais ordonné ! <a href="http://t.co/d36mTowU" title="http://korben.info/maid-ruby-script.html">korben.info/maid-ruby-scri…</a> - une gem pour tout ranger !</p>&mdash; David Authier (@david_authier) <a href="https://twitter.com/david_authier/status/241437800350760960" data-datetime="2012-08-31T07:30:31+00:00">August 31, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p>gem install maid するとメイドさんが手に入るので Ruby 便利．<a href="https://t.co/gH6XgWJH" title="https://github.com/benjaminoakes/maid">github.com/benjaminoakes/…</a></p>&mdash; りんだん（実際犬） (@Linda_pp) <a href="https://twitter.com/Linda_pp/status/241588990166310912" data-datetime="2012-08-31T17:31:18+00:00">August 31, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p>Maid un script pour automatiser le tri et le classement des fichiers <a href="http://t.co/9sGOM5GK" title="http://bit.ly/Rt48Ro">bit.ly/Rt48Ro</a></p>&mdash; Rémi Samier (@rsamier) <a href="https://twitter.com/rsamier/status/241463577565859840" data-datetime="2012-08-31T09:12:57+00:00">August 31, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p><a href="https://t.co/YnOzpwRV" title="https://github.com/benjaminoakes/maid">github.com/benjaminoakes/…</a> 這個拿來整理檔案似乎不錯.... <a href="http://t.co/rUt2f258" title="http://fb.me/1CxgLtmyq">fb.me/1CxgLtmyq</a></p>&mdash; xdite (@xdite) <a href="https://twitter.com/xdite/status/242335478626521088" data-datetime="2012-09-02T18:57:35+00:00">September 2, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p>メイドさん便利そう / benjaminoakes/maid <a href="https://t.co/hSlzo1WF" title="https://github.com/benjaminoakes/maid">github.com/benjaminoakes/…</a></p>&mdash; jugyo [河野十行] (@jugyo) <a href="https://twitter.com/jugyo/status/242752710091341824" data-datetime="2012-09-03T22:35:30+00:00">September 3, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p>メイドさんGPLだ。誰にも縛られない自由なメイドさんだ。 benjaminoakes/maid · GitHub <a href="http://t.co/CnA0BE52" title="http://ow.ly/1Ou237">ow.ly/1Ou237</a></p>&mdash; いろ (@irohiroki) <a href="https://twitter.com/irohiroki/status/242771134926426113" data-datetime="2012-09-03T23:48:43+00:00">September 3, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p>这个东西可以让你写ruby DSL来整理文件~赞 <a href="https://t.co/d4LPhuHf" title="https://github.com/benjaminoakes/maid">github.com/benjaminoakes/…</a></p>&mdash; Sean Lee (@seansay) <a href="https://twitter.com/seansay/status/242791501019611136" data-datetime="2012-09-04T01:09:39+00:00">September 4, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p>benjaminoakes/maid · GitHub <a href="http://t.co/yK9siqie" title="http://bit.ly/RFxA6X">bit.ly/RFxA6X</a></p>&mdash; わかめにゅーす（Ruby） (@wRubynews) <a href="https://twitter.com/wRubynews/status/242852498912727040" data-datetime="2012-09-04T05:12:02+00:00">September 4, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p>benjaminoakes/maid - GitHub <a href="http://t.co/tutvYOKm" title="http://dlvr.it/25jlQX">dlvr.it/25jlQX</a></p>&mdash; Uwe Stoll(@digitalseven) <a href="https://twitter.com/digitalseven/status/242802421825409025" data-datetime="2012-09-04T01:53:03+00:00">September 4, 2012</a></blockquote>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p>This is an example of beautiful, practical scripting and automation with Ruby <a href="http://t.co/gsG9IG5k" title="http://github.com/benjaminoakes/">github.com/benjaminoakes/</a>…</p>&mdash; Rodrigo Alves Vieira (@rodrigoavie) <a href="https://twitter.com/rodrigoavie/status/243671189757767680" data-datetime="2012-09-06T11:25:13+00:00">September 6, 2012</a></blockquote>
