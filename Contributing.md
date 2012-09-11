@@ -1,0 +1,1 @@
+It's recommended to develop Maid within a Virtual Machine (e.g. Vagrant).
