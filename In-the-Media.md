@@ -39,3 +39,7 @@ Ones I've found while searching.  Add your own by viewing details and then click
 <blockquote class="twitter-tweet"><p>benjaminoakes/maid - GitHub <a href="http://t.co/tutvYOKm" title="http://dlvr.it/25jlQX">dlvr.it/25jlQX</a></p>&mdash; Uwe Stoll(@digitalseven) <a href="https://twitter.com/digitalseven/status/242802421825409025" data-datetime="2012-09-04T01:53:03+00:00">September 4, 2012</a></blockquote>
 
 <blockquote class="twitter-tweet"><p>This is an example of beautiful, practical scripting and automation with Ruby <a href="http://t.co/gsG9IG5k" title="http://github.com/benjaminoakes/">github.com/benjaminoakes/</a>…</p>&mdash; Rodrigo Alves Vieira (@rodrigoavie) <a href="https://twitter.com/rodrigoavie/status/243671189757767680" data-datetime="2012-09-06T11:25:13+00:00">September 6, 2012</a></blockquote>
+
+<blockquote class="twitter-tweet"><p>"Be lazy. Let Maid clean up after you" <a href="https://t.co/8F6z4jrA" title="https://github.com/benjaminoakes/maid">github.com/benjaminoakes/…</a></p>&mdash; Robert Klep (@robertklep) <a href="https://twitter.com/robertklep/status/245500770269683712" data-datetime="2012-09-11T12:35:19+00:00">September 11, 2012</a></blockquote>
+
+<blockquote class="twitter-tweet"><p>★ benjaminoakes/maid <a href="http://t.co/AMn4du3M" title="http://bit.ly/OxwAS2">bit.ly/OxwAS2</a></p>&mdash; Klaus Hartl (@carhartl) <a href="https://twitter.com/carhartl/status/245498460625858561" data-datetime="2012-09-11T12:26:08+00:00">September 11, 2012</a></blockquote>
