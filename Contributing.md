@@ -1,3 +1,7 @@
+Wow, you want to contribute?  That's awesome!  Thanks!
+
+To make things easier on you, I've compiled some Notes and Guidelines.
+
 ## Recommendations
 
 ### Develop in a Virtual Machine
