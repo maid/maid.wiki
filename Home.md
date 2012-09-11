@@ -10,13 +10,13 @@ Please share :)
 * Checking for several file-types/extensions at once (idea to make single rules more flexible)
 * Clean out a working directory once a day.  That is, put temporary files that you don't need to keep more than a day in `~/tmp` and then have Maid automatically `trash` that folder and recreate it once a day.
 
-Misc
-----
-
-* [[In the Media]]
-
 Maintenance
 -----------
 
 * [[Contributing]]
 * [[Release Process]]
+
+Misc
+----
+
+* [[In the Media]]
