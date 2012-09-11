@@ -1,6 +1,6 @@
 Wow, you want to contribute?  That's awesome!  Thanks!
 
-To make things easier on you, I've compiled some Notes and Guidelines.
+To make things easier on you, here are some notes and guidelines.
 
 ## Recommendations
 
