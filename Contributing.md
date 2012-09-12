@@ -12,6 +12,12 @@ It's recommended to develop Maid within a Virtual Machine (e.g. Vagrant), just s
 
 Support 1.8.7 and 1.9.3 as much as possible.
 
+### Style
+
+It's encouraged that you follow https://github.com/bbatsov/ruby-style-guide (as long as it works in Ruby 1.8.7).
+
+If you find code that doesn't follow that style guide, please update the code in Maid.  (It's not the style @benjaminoakes originally wrote Maid in, so it's an adjustment, but hopefully one many people can adjust to.  That is, it's an agreed-upon style from the Ruby community.)
+
 ## Patches/Pull Requests
 
 * Fork the project.
