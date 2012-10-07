@@ -5,6 +5,7 @@ Blog Posts
 
 * [OneThingWell: Maid](http://onethingwell.org/post/30455088809/maid) - August 29th, 2012
 * [Maid – Paresseux mais ordonné!](http://korben.info/maid-ruby-script.html) (FR) - August 30th, 2012
+* [Gizmo's Freeware](http://www.techsupportalert.com/comment/reply/2149/98500)
 
 Podcasts
 --------
