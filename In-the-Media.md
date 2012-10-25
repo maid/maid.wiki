@@ -11,7 +11,7 @@ Blog Posts
 Podcasts
 --------
 
-* [Ruby5 Podcast #302](http://ruby5.envylabs.com/episodes/306-episode-302-august-31st-2012) (at 2:45) - August 31st, 2012
+* [Ruby5 Podcast #302](http://ruby5.envylabs.com/episodes/306-episode-302-august-31st-2012) (at 2:45) - August 31st, 2012 ([excerpt](https://github.com/benjaminoakes/maid/wiki/Buzz/302-ruby5-maid-excerpt.ogg))
 
 Tweets
 ------
