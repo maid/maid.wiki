@@ -29,4 +29,4 @@ Misc
 ----
 
 * [[In the Media]]
-* [[Presentation]] (made with Slidedown)
+* [[Presentation]] (or [compiled into a slide deck with Slidedown](http://media.benjaminoakes.com/2012/10-25-maid-presentation.html))
