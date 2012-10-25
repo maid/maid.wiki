@@ -1,6 +1,8 @@
 Ideas for Using Maid
 --------------------
 
+Hi IC Ruby
+
 Please share some general ideas about how to use maid
 
 * Adding files to iTunes on Mac OS X (working - check the maid sample command)
