@@ -1,6 +1,6 @@
 Wow, you want to contribute?  That's awesome!  Thanks!
 
-To make things easier on you, here are some notes and guidelines.
+To make things easier on you, here are some notes and guidelines.  The [[rest of the wiki | Home]] may also be useful.
 
 ## Recommendations
 
