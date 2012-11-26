@@ -4,8 +4,8 @@ Community support of other distributions is welcome, however.  People have gotte
 
 ## Works
 
-* (Name of distribution)
+* (Name of distribution, version)
 
 ## Doesn't work
 
-* (Name of distribution, description of issues encountered)
+* (Name of distribution, version, description of issues encountered)
