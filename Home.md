@@ -17,6 +17,7 @@ Please share some general ideas about how to use maid
 If you'd like to share your rules with others, please add a link here.  Thanks for helping build a community!
 
 * [benjaminoakes](https://github.com/benjaminoakes/maid-example)
+* [bobthecow](https://gist.github.com/4321983)
 
 Maintenance
 -----------
