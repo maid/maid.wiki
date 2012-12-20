@@ -8,6 +8,10 @@ To make things easier on you, here are some notes and guidelines.  The [[rest of
 
 It's recommended to develop Maid within a Virtual Machine (e.g. [Vagrant](http://vagrantup.com/)), just so you don't accidentally end up harming your main machine.  Ubuntu 12.04 (Precise) is preferred as of 2012-09-11.  Please read through the comments in this project's `Vagrantfile` for more details.
 
+To get started:
+
+    vagrant up
+
 ### Ruby versions
 
 Support 1.8.7 and 1.9.3 as much as possible.
