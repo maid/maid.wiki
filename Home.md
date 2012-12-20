@@ -1,3 +1,12 @@
+Personal Maid rules
+-------------------
+
+If you'd like to share your rules with others, please add a link here.  Thanks for helping build a community!
+
+* [benjaminoakes](https://github.com/benjaminoakes/maid-example)
+* [bobthecow](https://gist.github.com/4321983)
+* [gsiener](https://github.com/gsiener/rules.rb)
+
 Ideas for Using Maid
 --------------------
 
@@ -11,14 +20,6 @@ Please share some general ideas about how to use maid
 * Clean out a working directory once a day.  That is, put temporary files that you don't need to keep more than a day in `~/tmp` and then have Maid automatically `trash` that folder and recreate it once a day.
 
 ... or check some [[Example Rules]]
-
-### Personal Maid rules
-
-If you'd like to share your rules with others, please add a link here.  Thanks for helping build a community!
-
-* [benjaminoakes](https://github.com/benjaminoakes/maid-example)
-* [bobthecow](https://gist.github.com/4321983)
-* [gsiener](https://github.com/gsiener/rules.rb)
 
 Maintenance
 -----------
