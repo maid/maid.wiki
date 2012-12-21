@@ -13,7 +13,7 @@ QA:
 
 Stable release:
 
-* Double check with bet a testers
+* Double check with beta testers
 * Release to RubyGems
 
 TODO:
