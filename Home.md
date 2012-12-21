@@ -22,7 +22,7 @@ Please share some general ideas about how to use maid
 
 ... or check some [[Example Rules]]
 
-Maintenance
+Development
 -----------
 
 * [[Contributing]]
