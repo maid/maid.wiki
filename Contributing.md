@@ -28,7 +28,7 @@ Please keep lines under 120 characters so they can be easily reviewed in GitHub
 
 * Fork the project.
 * Make your feature addition or bug fix.  (In a topic branch, preferrably.)  Please follow the style recommendations (see above).
-* Add tests for it. This is important so I don’t break it in a future version unintentionally.
+* **Add specs for it.** This is important so I don’t break it in a future version unintentionally.
 * Commit, do not mess with rakefile, version, or history. (if you want to have your own version, that is fine but bump version in a commit by itself I can ignore when I pull)
 * Send me a pull request. Bonus points for topic branches.
 
