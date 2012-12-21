@@ -1,5 +1,7 @@
 (Draft)
 
+* Follow [SemVer](http://semver.org/) as much as possible
+
 QA:
 
 * Run specs
