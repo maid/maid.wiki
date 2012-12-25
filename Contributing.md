@@ -24,6 +24,10 @@ If you find code that doesn't follow that style guide, please update the code in
 
 Please keep lines under 120 characters so they can be easily reviewed in GitHub
 
+### Documentation
+
+Use Markdown, as understood by YARD.  Run `yard` to generate.
+
 ## Patches/Pull Requests
 
 * Fork the project.
