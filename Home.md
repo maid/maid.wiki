@@ -3,6 +3,7 @@ Personal Maid rules
 
 If you'd like to share your rules with others, please add a link here.  Thanks for helping build a community!
 
+* [adtaylor](https://github.com/adtaylor/maid-rules/blob/master/rules.rb)
 * [benjaminoakes](https://github.com/benjaminoakes/maid-example)
 * [bobthecow](https://gist.github.com/4321983)
 * [gsiener](https://github.com/gsiener/rules.rb)
