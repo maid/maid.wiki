@@ -8,7 +8,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [bobthecow](https://gist.github.com/4321983)
 * [gsiener](https://github.com/gsiener/rules.rb)
 * [noahd1](https://github.com/noahd1/dotfiles/blob/master/.maid/rules.rb)
-* [JohnColvin](https://github.com/JohnColvin/.maid)
+* [JohnColvin](https://github.com/JohnColvin/.maid/blob/master/rules.rb)
 
 Ideas for Using Maid
 --------------------
