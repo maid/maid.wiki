@@ -7,6 +7,7 @@ Blog Posts
 * [Maid – Paresseux mais ordonné!](http://korben.info/maid-ruby-script.html) (FR) - August 30th, 2012
 * [Gizmo's Freeware](http://www.techsupportalert.com/comment/reply/2149/98500)
 * [This weeks round up - Blog - Unboxed Consulting](http://www.unboxedconsulting.com/blog/this-weeks-round-up)
+* [A Fresh Cup - Home - Double Shot #1025](http://afreshcup.com/home/2012/12/18/double-shot-1025.html)
 
 Podcasts
 --------
