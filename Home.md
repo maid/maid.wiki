@@ -14,7 +14,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [carcogap](https://github.com/carcogap/CWS/blob/master/lib/tasks/maid_rules.rb)
 * [GEverding](https://github.com/GEverding/dotfiles/blob/master/.maid/rules.rb)
 * [gsiener](https://github.com/gsiener/rules.rb)
-* [jjosh-mcintosh](https://github.com/jjosh-mcintosh/dotfiles/blob/7ae4d1b48022628386beee38f52bbb9086bebf18/settings/maid.symlink/rules.rb)
+* [jjosh-mcintosh](https://github.com/jjosh-mcintosh/dotfiles/blob/master/settings/maid.symlink/rules.rb)
 * [JohnColvin](https://github.com/JohnColvin/.maid/blob/master/rules.rb)
 * [jupbarrera](https://github.com/jupbarrera/dotfiles/blob/master/.maid/rules.rb)
 * [leifg](https://github.com/leifg/dotfiles/blob/master/maid/rules.rb)
