@@ -19,6 +19,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [JohnColvin](https://github.com/JohnColvin/.maid/blob/master/rules.rb)
 * [jupbarrera](https://github.com/jupbarrera/dotfiles/blob/master/.maid/rules.rb)
 * [leifg](https://github.com/leifg/dotfiles/blob/master/maid/rules.rb)
+* [mitchty](https://github.com/mitchty/homesrc/blob/master/dotfiles/maid/rules.rb)
 * [ngerakines](https://github.com/ngerakines/maid/blob/master/rules.rb)
 * [nicoritschel](https://gist.github.com/4687364)
 * [noahd1](https://github.com/noahd1/dotfiles/blob/master/.maid/rules.rb)
