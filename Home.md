@@ -56,6 +56,7 @@ Development
 Misc
 ----
 
+* [The Journey To Linux - New Media](https://github.com/k2052/TheJourneyToLinux/blob/master/fragments/NewMedia.md)
 * [[In the Media]]
 * [[Linux Compatibility]]
 * [[Presentation]] (or [compiled into a slide deck with Slidedown](http://media.benjaminoakes.com/2012/10-25-maid-presentation.html))
