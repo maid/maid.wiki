@@ -57,6 +57,7 @@ Development
 Misc
 ----
 
+* [OSTATIC - Let The Maid Clean Up Your Desktop](http://ostatic.com/blog/let-the-maid-clean-up-your-desktop)
 * [The Journey To Linux - New Media](https://github.com/k2052/TheJourneyToLinux/blob/master/fragments/NewMedia.md)
 * [[In the Media]]
 * [[Linux Compatibility]]
