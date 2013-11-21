@@ -16,7 +16,6 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [HazukiShiro](https://github.com/HazukiShiro/.maid/blob/master/rules.rb)
 * [ibab](https://github.com/ibab/dotfiles/blob/master/maid/.maid/rules.rb)
 * [jessmartin](https://github.com/jessmartin/maids_orders/blob/master/rules.rb)
-* [jjosh-mcintosh](https://github.com/jjosh-mcintosh/dotfiles/blob/master/settings/maid.symlink/rules.rb)
 * [JohnColvin](https://github.com/JohnColvin/.maid/blob/master/rules.rb)
 * [jupbarrera](https://github.com/jupbarrera/dotfiles/blob/master/.maid/rules.rb)
 * [leifg](https://github.com/leifg/dotfiles/blob/master/maid/rules.rb)
