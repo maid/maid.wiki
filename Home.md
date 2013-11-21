@@ -12,7 +12,6 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [bobthecow](https://gist.github.com/4321983)
 * [BrianHicks](https://github.com/BrianHicks/dotfiles/blob/master/dotfiles/.maid/rules.rb)
 * [gdzngl](https://github.com/gdzngl/ani-maid-ed)
-* [GEverding](https://github.com/GEverding/dotfiles/blob/master/.maid/rules.rb)
 * [gsiener](https://github.com/gsiener/rules.rb)
 * [HazukiShiro](https://github.com/HazukiShiro/.maid/blob/master/rules.rb)
 * [ibab](https://github.com/ibab/dotfiles/blob/master/maid/.maid/rules.rb)
