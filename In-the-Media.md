@@ -9,6 +9,7 @@ Blog Posts
 * [This weeks round up - Blog - Unboxed Consulting](http://www.unboxedconsulting.com/blog/this-weeks-round-up)
 * [A Fresh Cup - Home - Double Shot #1025](http://afreshcup.com/home/2012/12/18/double-shot-1025.html)
 * [Lifehacker comment](http://lifehacker.com/5941966/factura-organizes-your-never+ending-file-archive)
+* [QuickLinks vom 14. April bis zum 29. April - instant-thinking.de](http://instant-thinking.de/2013/05/06/quicklinks-vom-14-april-bis-zum-29-april/)
 
 Podcasts
 --------
