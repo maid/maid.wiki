@@ -11,6 +11,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [benjaminoakes](https://github.com/benjaminoakes/maid-example)
 * [bobthecow](https://gist.github.com/4321983)
 * [BrianHicks](https://github.com/BrianHicks/dotfiles/blob/master/dotfiles/.maid/rules.rb)
+* [freder](https://github.com/freder/dot-files/blob/master/.maid/rules.rb)
 * [gdzngl](https://github.com/gdzngl/ani-maid-ed)
 * [gsiener](https://github.com/gsiener/rules.rb)
 * [HazukiShiro](https://github.com/HazukiShiro/.maid/blob/master/rules.rb)
