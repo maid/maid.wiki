@@ -3,6 +3,7 @@ Just a collection of what people are saying about Maid online.  There are severa
 Blog Posts
 ----------
 
+* [如何整理自己的电脑桌面？](http://www.zhihu.com/question/20481393/answer/16193548)
 * [OneThingWell: Maid](http://onethingwell.org/post/30455088809/maid) - August 29th, 2012
 * [Maid – Paresseux mais ordonné!](http://korben.info/maid-ruby-script.html) (FR) - August 30th, 2012
 * [Gizmo's Freeware](http://www.techsupportalert.com/comment/reply/2149/98500)
