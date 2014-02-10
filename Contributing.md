@@ -14,11 +14,11 @@ To get started:
 
 ### Ruby versions
 
-Support 1.8.7 and 1.9.3 as much as possible.
+See the README for current support status.
 
 ### Style
 
-It's encouraged that you follow https://github.com/bbatsov/ruby-style-guide (as long as it works in Ruby 1.8.7).
+It's encouraged that you follow https://github.com/bbatsov/ruby-style-guide.
 
 If you find code that doesn't follow that style guide, please update the code in Maid.  (It's not the style @benjaminoakes originally wrote Maid in, so it's an adjustment, but hopefully one many people can adjust to.  That is, it's an agreed-upon style from the Ruby community.)
 
