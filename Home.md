@@ -5,6 +5,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 
 * [AbleCoder](https://github.com/AbleCoder/dotfiles/blob/master/maid/.maid/rules.rb)
 * [adtaylor](https://github.com/adtaylor/maid-rules/blob/master/rules.rb)
+* [amonks](https://github.com/amonks/utilities/blob/master/maid/rules.rb)
 * [aniketpant](https://gist.github.com/4554948)
 * [anithri](https://github.com/anithri/dots/tree/master/etc/maid)
 * [asmallteapot](https://github.com/asmallteapot/dotfiles/blob/master/maid/rules.rb)
