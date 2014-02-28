@@ -22,15 +22,16 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [JohnColvin](https://github.com/JohnColvin/.maid/blob/master/rules.rb)
 * [johndbritton](https://github.com/johndbritton/dotfiles/blob/master/maid/rules.rb), [LaunchAgent](https://raw2.github.com/johndbritton/dotfiles/master/LaunchAgents/com.johndbritton.maid.plist)
 * [jupbarrera](https://github.com/jupbarrera/dotfiles/blob/master/.maid/rules.rb)
+* [larryhynes](https://github.com/larryhynes/dotfiles/blob/master/rules.rb)
 * [leifg](https://github.com/leifg/dotfiles/blob/master/maid/rules.rb)
 * [mitchty](https://github.com/mitchty/src/blob/master/dotfiles/maid/rules.rb)
-* [tuscoutermarsh](https://github.com/mscoutermarsh/maid/blob/master/rules.rb)
 * [ngerakines](https://github.com/ngerakines/maid/blob/master/rules.rb)
 * [nicoritschel](https://gist.github.com/4687364)
 * [noahd1](https://github.com/noahd1/dotfiles/blob/master/.maid/rules.rb)
 * [scicalculator](https://github.com/scicalculator/Unity-Shell/blob/master/misc/maid/rules.rb)
 * [st8998](https://github.com/st8998/environment/blob/master/maid/rules.rb)
 * [szaydel](https://github.com/szaydel/maid-rules/blob/master/rules.rb)
+* [tuscoutermarsh](https://github.com/mscoutermarsh/maid/blob/master/rules.rb)
 
 Ideas for Using Maid
 --------------------
