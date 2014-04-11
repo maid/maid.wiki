@@ -32,6 +32,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [st8998](https://github.com/st8998/environment/blob/master/maid/rules.rb)
 * [szaydel](https://github.com/szaydel/maid-rules/blob/master/rules.rb)
 * [tuscoutermarsh](https://github.com/mscoutermarsh/maid/blob/master/rules.rb)
+* [Photorec](https://gist.github.com/HugoPoi/10506768)
 
 Ideas for Using Maid
 --------------------
