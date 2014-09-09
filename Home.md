@@ -33,6 +33,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [szaydel](https://github.com/szaydel/maid-rules/blob/master/rules.rb)
 * [tuscoutermarsh](https://github.com/mscoutermarsh/maid/blob/master/rules.rb)
 * [Photorec](https://gist.github.com/HugoPoi/10506768)
+* [FoolishBrilliance](https://github.com/foolishbrilliance/zsh-dotfiles/blob/master/system/maid.symlink/rules.rb)
 
 Ideas for Using Maid
 --------------------
