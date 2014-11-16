@@ -22,6 +22,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [HazukiShiro](https://github.com/HazukiShiro/.maid/blob/master/rules.rb)
 * [ibab](https://github.com/ibab/dotfiles/blob/master/maid/.maid/rules.rb)
 * [jefftriplett](https://github.com/jefftriplett/dotfiles/blob/master/home/.maid/rules.rb)
+* [jeff.triplett](https://gitlab.com/jeff.triplett/dotfiles/blob/master/home/.maid/rules.rb) (GitLab)
 * [jessmartin](https://github.com/jessmartin/maids_orders/blob/master/rules.rb)
 * [JohnColvin](https://github.com/JohnColvin/.maid/blob/master/rules.rb)
 * [johndbritton](https://github.com/johndbritton/dotfiles/blob/master/maid/rules.rb), [LaunchAgent](https://raw2.github.com/johndbritton/dotfiles/master/LaunchAgents/com.johndbritton.maid.plist)
