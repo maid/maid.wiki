@@ -12,7 +12,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [benjaminoakes](https://github.com/benjaminoakes/maid-example)
 * [BeyondIM](https://github.com/BeyondIM/dotfiles/blob/master/.maid/rules.rb)
 * [bobthecow](https://gist.github.com/4321983)
-* [bradp](https://github.com/bradp/dotfiles/blob/master/.maid/rules.rb
+* [bradp](https://github.com/bradp/dotfiles/blob/master/.maid/rules.rb)
 * [BrianHicks](https://github.com/BrianHicks/dotfiles/blob/master/dotfiles/.maid/rules.rb)
 * [cobyism](https://github.com/cobyism/ricochet/blob/master/dotfiles/.maid/rules.rb)
 * [danbernier](https://github.com/danbernier/my-castle/blob/master/home/.maid/rules.rb)
