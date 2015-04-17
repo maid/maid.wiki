@@ -41,6 +41,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [noahd1](https://github.com/noahd1/dotfiles/blob/master/.maid/rules.rb)
 * [Photorec](https://gist.github.com/HugoPoi/10506768)
 * [scicalculator](https://github.com/scicalculator/Unity-Shell/blob/master/misc/maid/rules.rb)
+* [songchenwen](https://github.com/songchenwen/dotfiles/blob/master/maid_rules/rules.rb)
 * [st8998](https://github.com/st8998/environment/blob/master/maid/rules.rb)
 * [szaydel](https://github.com/szaydel/maid-rules/blob/master/rules.rb)
 * [tuscoutermarsh](https://github.com/mscoutermarsh/maid/blob/master/rules.rb)
