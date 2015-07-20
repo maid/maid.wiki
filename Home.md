@@ -43,6 +43,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [szaydel](https://github.com/szaydel/maid-rules/blob/master/rules.rb)
 * [tuscoutermarsh](https://github.com/mscoutermarsh/maid/blob/master/rules.rb)
 * [zegervdv](https://github.com/zegervdv/dotfiles/blob/master/maid/general.rb)
+* [torrottum](https://github.com/torrottum/dotfiles/blob/master/.maid/rules.rb)
 
 Ideas for Using Maid
 --------------------
