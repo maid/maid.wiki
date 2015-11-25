@@ -36,6 +36,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [nicoritschel](https://gist.github.com/4687364)
 * [niklasnson](https://github.com/niklasnson/dotfiles/blob/master/maid/rules.rb)
 * [noahd1](https://github.com/noahd1/dotfiles/blob/master/.maid/rules.rb)
+* [orther](https://github.com/orther/dotfiles/blob/version-2/maid/rules.rb)
 * [Photorec](https://gist.github.com/HugoPoi/10506768)
 * [scicalculator](https://github.com/scicalculator/Unity-Shell/blob/master/misc/maid/rules.rb)
 * [songchenwen](https://github.com/songchenwen/dotfiles/blob/master/maid_rules/rules.rb)
