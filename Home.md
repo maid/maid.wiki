@@ -7,6 +7,7 @@ If you'd like to share your rules with others, please add a link here.  Thanks f
 * [adtaylor](https://github.com/adtaylor/maid-rules/blob/master/rules.rb)
 * [aniketpant](https://gist.github.com/4554948)
 * [anithri](https://github.com/anithri/dots/tree/master/etc/maid)
+* [aonghas](https://github.com/aonghas/maid-rules/blob/master/rules.rb)
 * [asmallteapot](https://github.com/asmallteapot/dotfiles/blob/master/maid/rules.rb)
 * [benjaminoakes](https://github.com/benjaminoakes/maid-example)
 * [BeyondIM](https://github.com/BeyondIM/dotfiles/blob/master/.maid/rules.rb)
