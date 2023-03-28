@@ -18,8 +18,9 @@ Procedure:
 3. Rebase your branch (`git rebase -i origin master && git push --force-with-lease`) and edit your branch's commit history so that it's
    intelligible to reviewers.
 4. Merge all relevant PRs to `master`, this will update the `release-please`-generated PR.
-5. Once the release is ready, merge the `release-please`-generated PR into `master`.
-6. `release-please` will automatically increment versions, create tags, GitHub
+5. Once the release is ready, checkout the release branch locally and `git commit --amend` to sign the commit as all commits to `master` must be signed.
+6. Merge the `release-please`-generated PR into `master`.
+7. `release-please` will automatically increment versions, create tags, GitHub
    releases, and publish to rubygems.org
 
 # If a PR was merged without a `type`
