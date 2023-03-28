@@ -45,7 +45,7 @@ the PR.
 
 # To manually specify a release version (should only be necessary for prereleases)
 
-Edit the `.github/workflows/release.yml` file and uncomment L34-35 to set
+Edit the `.github/workflows/release.yml` file and uncomment L49-50 to set
 `prelease: true` and `release-as: <version>`.
 
 > Note that `release-please` only understands semver proper, so
