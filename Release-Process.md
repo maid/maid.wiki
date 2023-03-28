@@ -50,10 +50,11 @@ Edit the `.github/workflows/release.yml` file and uncomment L34-35 to set
 > Note that `release-please` only understands semver proper, so
 > `v1.0.0.alpha.1` will result in `v1.0.0`. Instead, specify the version as
 > `v1.0.0-alpha.1`. Rubygems will replace `-` with `.pre.` when processing the
-> version[0].
+> version[^0].
 
 Once the prerelease is made (i.e. the `release-please`-generated PR merged),
 comment L34-35 again and merge to avoid issues with the next release as these
 options will override anything else.
 
-[0]: https://github.com/rubygems/rubygems/blob/18dbac7d149fb03e4e715be79e284741f800882d/lib/rubygems/version.rb#L229
+
+[^0]: https://github.com/rubygems/rubygems/blob/18dbac7d149fb03e4e715be79e284741f800882d/lib/rubygems/version.rb#L229
