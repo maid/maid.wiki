@@ -56,5 +56,11 @@ Once the prerelease is made (i.e. the `release-please`-generated PR merged),
 comment L34-35 again and merge to avoid issues with the next release as these
 options will override anything else.
 
+# To create a full release after a series of prereleases:
+
+Make an empty commit **on the `master` branch directly** with `git commit --allow-empty -m "chore: release x.x.x" -m "Release-As: x.x.x"`, see https://github.com/googleapis/release-please/blob/2b56b2213c10c6a0d3265746b10b19fbfce47292/README.md#how-do-i-change-the-version-number.
+
+> It is imperative that the commit be made directly on `master` and not via a PR as the latter won't do anything.
+
 
 [^0]: https://github.com/rubygems/rubygems/blob/18dbac7d149fb03e4e715be79e284741f800882d/lib/rubygems/version.rb#L229
