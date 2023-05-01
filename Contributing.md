@@ -4,13 +4,23 @@ To make things easier on you, here are some notes and guidelines.  The [[rest of
 
 ## Recommendations
 
-### Use FakeFS
+### Use FakeFS (and optionally Vagrant)
 
 This is paramount. If your test touches the filesystem without using FakeFS, **you will write to your real filesystem**.
 
 When writing a new spec file, add `fakefs: true` to your topmost describe (see https://github.com/maid/maid/blob/9b1dc7514932e05ed743e21bccc4ce53d824671e/spec/lib/maid/tools_spec.rb#L9 for an example)
 
 We are planning on eliminating this footgun altogether eventually. In the meantime, FakeFS is required.
+
+#### Vagrant
+
+If you'd like, you can also run the tests in a Vagrant box so that the tests can't impact your live filesystem.
+
+```bash
+$ vagrant up && vagrant ssh --command 'cd /vagrant && bundle exec guard'
+```
+
+> The Vagrant box can take a little while to provision, because some ruby versions must be compiled from source.
 
 ### Targeted Ruby versions
 
