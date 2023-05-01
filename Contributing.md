@@ -4,36 +4,57 @@ To make things easier on you, here are some notes and guidelines.  The [[rest of
 
 ## Recommendations
 
-### Develop in a Virtual Machine
+### Use FakeFS
 
-It's recommended to develop Maid within a Virtual Machine (e.g. [Vagrant](http://vagrantup.com/)), just so you don't accidentally end up harming your main machine.  Ubuntu 12.04 (Precise) is preferred as of 2012-09-11.  Please read through the comments in this project's `Vagrantfile` for more details.
+This is paramount. If your test touches the filesystem without using FakeFS, **you will write to your real filesystem**.
 
-To get started:
+When writing a new spec file, add `fakefs: true` to your topmost describe (see https://github.com/maid/maid/blob/9b1dc7514932e05ed743e21bccc4ce53d824671e/spec/lib/maid/tools_spec.rb#L9 for an example)
 
-    vagrant up
+We are planning on eliminating this footgun altogether eventually. In the meantime, FakeFS is required.
 
-### Ruby versions
+### Targeted Ruby versions
 
-See the README for current support status.
+See [SECURITY.md](https://github.com/maid/maid/blob/master/SECURITY.md#ruby) for current support status.
+
+### Ruby version for development
+
+See [.ruby-version](https://github.com/maid/maid/blob/master/.ruby-version) for which version to use while developing.
+
+> If you're using [RVM](https://rvm.io/rvm/install), `rvm use` will switch to the correct Ruby version (or prompt you to install it) and use the `maid-dev` gemset.
+
+### Guard
+
+We recommend using [Guard](https://github.com/guard/guard) for development. It will run all the specs and correct minor styles issues automatically every time a `.rb` file is written.
+
+Run it with `bundle exec guard`, manually run Rubocop by typing `rubocop` at the prompt, manually run specs by typing `rspec` at the prompt.
 
 ### Style
 
-It's encouraged that you follow https://github.com/bbatsov/ruby-style-guide.
+Maid uses Rubocop to enforce style. The rules are defined in two places: [.rubocop.yml](https://github.com/maid/maid/blob/master/.rubocop.yml) and [.rubocop_todo.yml](https://github.com/maid/maid/blob/master/.rubocop_todo.yml). The latter file containing overrides to the rules in .rubocop.yml. The objective is to delete .rubocop_todo.yml evenutally as the overrides become unnecessary.
 
-If you find code that doesn't follow that style guide, please update the code in Maid.  (It's not the style @benjaminoakes originally wrote Maid in, so it's an adjustment, but hopefully one many people can adjust to.  That is, it's an agreed-upon style from the Ruby community.)
+For all intents and purposes, the rules in .rubocop.yml are to be followed.
 
-Please keep lines under 120 characters so they can be easily reviewed in GitHub
+> Running `bundle exec guard` will automatically correct minor style issues every time a `.rb` file is saved.
+
+> The GitHub Actions pipeline includes a linting job, and will fail the build if Rubocop reports any issue.
+
+### Testing
+
+Run existing tests with `bundle exec rspec` or through Guard (`bundle exec guard`, then `rspec` at the prompt).
+
+Code coverage data is output for each test run at `coverage/index.html`. The build will fail if test coverage drops, so please make sure to add tests for your changes.
+
+To maintain code quality and help future refactoring efforts, we cannot merge patches that don't come with tests.
 
 ### Documentation
 
 Use Markdown, as understood by YARD.  Run `yard` to generate.
 
+See https://www.rubydoc.info/gems/yard/file/docs/Tags.md for documentation on the YARD format.
+
 ## Patches/Pull Requests
 
 * Fork the project.
-* Make your feature addition or bug fix.  (In a topic branch, preferrably.)  Please follow the style recommendations (see above).
-* **Add specs for it.** This is important so I don’t break it in a future version unintentionally.
-* Commit, do not mess with rakefile, version, or history. (if you want to have your own version, that is fine but bump version in a commit by itself I can ignore when I pull)
-* Send me a pull request. Bonus points for topic branches.
-
-Each milestone has a branch **with the same name**.  If you know where it should go, please open a pull request on the milestone branch rather than `master`.
+* Make your changes. Please follow the style recommendations (see above).
+* **Ensure you've added specs that cover your changes.** This is important to maintain quality standards and help refactoring in the future.
+* Open a PR.
