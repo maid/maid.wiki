@@ -1,11 +1,5 @@
-**NOTE:** Ubuntu is the only *officially* supported Linux distribution.  (For more on how Maid is tested, see its [Vagrant configuration](https://github.com/benjaminoakes/maid/blob/master/Vagrantfile).)
+Maid is tested on the two most recent Ubuntu versions, see https://github.com/maid/maid/blob/master/.github/workflows/test.yml for the specifics.
 
-Community support of other distributions is welcome, however.  People have gotten Maid working on their distribution of choice can document their experiences here.
+Other Linux distributions should work, provided the Ruby version is supported (see [SECURITY.md](https://github.com/maid/maid/blob/master/SECURITY.md#ruby).
 
-## Works
-
-* (Name of distribution, version)
-
-## Doesn't work
-
-* (Name of distribution, version, description of issues encountered)
+If running into issues with a specific Linux distribution, please [open an issue](https://github.com/maid/maid/issues/new?assignees=&labels=bug&template=bug_report.md&title=%3CShort+description+of+the+issue%3E) so we can investigate.
