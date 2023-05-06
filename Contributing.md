@@ -4,13 +4,18 @@ To make things easier on you, here are some notes and guidelines.  The [[rest of
 
 ## Recommendations
 
-### Use FakeFS (and optionally Vagrant)
+### Use FakeFS (and optionally Docker or Vagrant)
 
 This is paramount. If your test touches the filesystem without using FakeFS, **you will write to your real filesystem**.
 
 When writing a new spec file, add `fakefs: true` to your topmost describe (see https://github.com/maid/maid/blob/9b1dc7514932e05ed743e21bccc4ce53d824671e/spec/lib/maid/tools_spec.rb#L9 for an example)
 
 We are planning on eliminating this footgun altogether eventually. In the meantime, FakeFS is required.
+#### Docker
+
+```bash
+$ ./script/docker-test  # will run `guard` within the container
+```
 
 #### Vagrant
 
