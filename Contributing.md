@@ -26,6 +26,12 @@ $ vagrant up && vagrant ssh --command 'cd /vagrant && bundle exec guard'
 
 > The Vagrant box can take a little while to provision, because some ruby versions must be compiled from source (see https://github.com/maid/maid/issues/314.)
 
+#### Running `rspec` anyway outside an isolated environment
+
+Be advised, this will write to your live filesystem and to your homedir.
+
+If you wish to do it anyway (seriously, don't!), set the `ISOLATED=true` env var and then run `rspec`.
+
 ### Targeted Ruby versions
 
 See [SECURITY.md](https://github.com/maid/maid/blob/master/SECURITY.md#ruby) for current support status.
