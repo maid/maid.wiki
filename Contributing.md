@@ -14,7 +14,7 @@ FakeFS use is being gradually removed, but legacy tests use `~` to write test fi
 
 #### Docker
 
-Ruby 3.2:
+Ruby 3:
 ```bash
 $ ./script/docker-test  # will run `guard` within the container
 ```
