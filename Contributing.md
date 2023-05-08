@@ -4,13 +4,14 @@ To make things easier on you, here are some notes and guidelines.  The [[rest of
 
 ## Recommendations
 
-### Use FakeFS (and optionally Docker or Vagrant)
+### Use Docker or Vagrant
 
-This is paramount. If your test touches the filesystem without using FakeFS, **you will write to your real filesystem**.
+This is paramount as the test suite will write files to your homedir and potentially elsewhere.
 
-When writing a new spec file, add `fakefs: true` to your topmost describe (see https://github.com/maid/maid/blob/9b1dc7514932e05ed743e21bccc4ce53d824671e/spec/lib/maid/tools_spec.rb#L9 for an example)
+Historically, the tests used FakeFS which didn't touch the live filesystem.
 
-We are planning on eliminating this footgun altogether eventually. In the meantime, FakeFS is required.
+FakeFS use is being gradually removed, but legacy tests use `~` to write test files and don't delete them afterwards. This wasn't a concern with FakeFS as we'd get a clean filesystem every time. Replacing uses of `~` by `/tmp/maid-test/` is tracked in https://github.com/maid/maid/issues/316.
+
 #### Docker
 
 ```bash
@@ -19,13 +20,11 @@ $ ./script/docker-test  # will run `guard` within the container
 
 #### Vagrant
 
-If you'd like, you can also run the tests in a Vagrant box so that the tests can't impact your live filesystem.
-
 ```bash
 $ vagrant up && vagrant ssh --command 'cd /vagrant && bundle exec guard'
 ```
 
-> The Vagrant box can take a little while to provision, because some ruby versions must be compiled from source.
+> The Vagrant box can take a little while to provision, because some ruby versions must be compiled from source (see https://github.com/maid/maid/issues/314.)
 
 ### Targeted Ruby versions
 
