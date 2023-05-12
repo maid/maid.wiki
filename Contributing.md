@@ -16,12 +16,12 @@ FakeFS use is being gradually removed, but legacy tests use `~` to write test fi
 
 Ruby 3:
 ```bash
-$ ./script/docker-test  # will run `guard` within the container
+$ rake docker:default  # will run `guard` within the container
 ```
 
 Ruby 2.7 (useful for fixing specs that only fail for ruby-2.7):
 ```bash
-$ ./script/docker-test-27
+$ rake docker:27
 ```
 
 #### Vagrant
