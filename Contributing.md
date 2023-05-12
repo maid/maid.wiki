@@ -21,7 +21,7 @@ $ rake docker:default  # will run `guard` within the container
 
 Ruby 2.7 (useful for fixing specs that only fail for ruby-2.7):
 ```bash
-$ rake docker:27
+$ rake docker:27  # same thing but with ruby-2.7
 ```
 
 #### Vagrant
