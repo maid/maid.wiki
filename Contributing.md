@@ -4,7 +4,7 @@ To make things easier on you, here are some notes and guidelines.  The [[rest of
 
 ## Recommendations
 
-### Use Docker or Vagrant
+### Use Docker
 
 This is paramount as the test suite will write files to your homedir and potentially elsewhere.
 
@@ -18,19 +18,6 @@ Ruby 3:
 ```bash
 $ rake guard:docker   # will run `guard` in a container
 ```
-
-Ruby 2.7 (useful for fixing specs that only fail for ruby-2.7):
-```bash
-$ rake guard:docker27  # same thing but with ruby-2.7
-```
-
-#### Vagrant
-
-```bash
-$ vagrant up && vagrant ssh --command 'cd /vagrant && bundle exec guard'
-```
-
-> The Vagrant box can take a little while to provision, because some ruby versions must be compiled from source (see https://github.com/maid/maid/issues/314.)
 
 #### Running `rspec` anyway outside an isolated environment
 
