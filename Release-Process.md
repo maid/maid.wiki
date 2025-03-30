@@ -5,8 +5,8 @@ This means that all PR titles should follow the [Angular commit message format](
 -  **build**: Changes that affect the build system or external dependencies (example scopes: rake, gulp, broccoli, npm)
 -  **ci**: Changes to our CI configuration files and scripts (examples: GitHub Actions, CircleCi, SauceLabs)
 -  **docs**: Documentation only changes
--  **feat**: A new feature
--  **fix**: A bug fix
+-  **feat**: A new feature (will create a release)
+-  **fix**: A bug fix (will create a release)
 -  **perf**: A code change that improves performance
 -  **refactor**: A code change that neither fixes a bug nor adds a feature
 -  **test**: Adding missing tests or correcting existing tests
@@ -61,6 +61,12 @@ options will override anything else.
 Make an empty commit **on the `master` branch directly** with `git commit --allow-empty -m "chore: release x.x.x" -m "Release-As: x.x.x"`, see https://github.com/googleapis/release-please/blob/2b56b2213c10c6a0d3265746b10b19fbfce47292/README.md#how-do-i-change-the-version-number.
 
 > It is imperative that the commit be made directly on `master` and not via a PR as the latter won't do anything.
+
+# To debug release-please
+
+In a branch, make changes to the `release-please-config.json` file, push to the remote, then run this command:
+
+`$ npx release-please release-pr --token=<(preferably readonly) PAT> --repo-url="maid/maid" --debug --dry-run --target-branch <branch name>`
 
 
 [^0]: https://github.com/rubygems/rubygems/blob/18dbac7d149fb03e4e715be79e284741f800882d/lib/rubygems/version.rb#L229
