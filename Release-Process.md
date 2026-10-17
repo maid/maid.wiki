@@ -24,9 +24,17 @@ Procedure:
 
 # For breaking changes
 
-1. Add a `!` to the commit type (e.g. `chore!: Drop Ruby 3.2`)
+1. *Don't* add a `!` to the commit type (e.g. `chore: Drop Ruby 3.2`)
 2. Add `BREAKING CHANGE: <explanation>` in the PR body
 3. Squash merge
+
+The commit should look like:
+
+```
+chore: Drop Ruby 3.2
+
+BREAKING CHANGE: Drop EOL Ruby 3.2, now requires ruby >= 3.3.0
+```
 
 # If a PR was merged without a `type`
 
