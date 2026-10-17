@@ -22,6 +22,12 @@ Procedure:
 6. `release-please` will automatically increment versions, create tags, GitHub
    releases, and publish to rubygems.org
 
+# For breaking changes
+
+1. Add a `!` to the commit type (e.g. `chore!: Drop Ruby 3.2`)
+2. Add `BREAKING CHANGE: <explanation>` in the PR body
+3. Squash merge
+
 # If a PR was merged without a `type`
 
 **Do not create a new PR.**
